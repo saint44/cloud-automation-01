@@ -1,0 +1,6 @@
+# add your dependencies here, e.g.
+# requests
+pyotp
+schedule
+selenium
+2captcha-python
